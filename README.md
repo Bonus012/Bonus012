@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-Je suis un étudiant en informatique spécialisé dans le développement de jeux, passionné par la création de systèmes complexes et par la compréhension profonde de ce qui se cache derrière chaque mécanique. J’aime autant imaginer et affiner des fonctionnalités de gameplay que plonger dans des aspects plus techniques comme les shaders, la génération procédurale ou l’architecture interne d’un projet.
+Etudiant en 3eme année de développement informatique spécialisé jeux vidéos
+Spécialisé en C#, Unity et systèmes procéduraux, je crée des jeux et des projets toujours plus ambitieux.
 
-Je travaille principalement avec Unity, Unreal Engine et le C++ bas niveau, et je cherche toujours à produire des systèmes propres, maîtrisés et évolutifs. J’accorde une grande importance à la clarté, à la performance et à la capacité d’un projet à grandir sans perdre en qualité.
-
-Je passe une grande partie de mon temps à expérimenter, prototyper et repousser mes limites techniques. Beaucoup de mes projets sont encore privés ou en cours de développement, mais ils reflètent tous la même intention : apprendre, comprendre et construire des expériences solides et cohérentes.
+# 💻 Tech :
+![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E)
